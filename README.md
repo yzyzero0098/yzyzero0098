@@ -24,6 +24,14 @@ analysis notes, and privacy-aware automation templates.
   Curated analysis workspace for heat-stress glycine supplementation, including
   16S microbiome, RNA-seq, phenotype, and integration scripts.
 
+- [loop-engineering-agent-template](https://github.com/yzyzero0098/loop-engineering-agent-template)  
+  Synthetic agent-loop engineering template with task queues, deterministic
+  tools, evaluator gates, retry states, and audit reports.
+
+- [asset-analysis-loop-template](https://github.com/yzyzero0098/asset-analysis-loop-template)  
+  Synthetic analysis-loop template with normalization, feature building,
+  scoring, ranking, and review-report generation.
+
 - [asset-report-automation-methods](https://github.com/yzyzero0098/asset-report-automation-methods)  
   Sanitized template for report collection, parsing, normalization,
   reconciliation, and dry-run validation.
